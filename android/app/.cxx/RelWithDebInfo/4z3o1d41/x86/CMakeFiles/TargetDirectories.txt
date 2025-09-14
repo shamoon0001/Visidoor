@@ -1,0 +1,2 @@
+C:/Users/HP/StudioProjects/visidoor_user/android/app/.cxx/RelWithDebInfo/4z3o1d41/x86/CMakeFiles/edit_cache.dir
+C:/Users/HP/StudioProjects/visidoor_user/android/app/.cxx/RelWithDebInfo/4z3o1d41/x86/CMakeFiles/rebuild_cache.dir
